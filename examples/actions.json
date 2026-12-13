@@ -1,0 +1,6 @@
+[
+  {"id":"cert.check","kind":"read","confirmation":false},
+  {"id":"container.preview","kind":"read","confirmation":false},
+  {"id":"container.apply","kind":"write","confirmation":true}
+]
+
